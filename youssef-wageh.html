@@ -10,6 +10,7 @@
 
   <div class="header">
     <h1>FCAI</h1>
+    <button type="button" id="themeToggle" class="theme-btn">Dark Mode</button>
   </div>
 
   <div class="container">
@@ -18,10 +19,29 @@
       <h2>Youssef Wageh</h2>
       <p><strong>Email:</strong> yousseffwageh2008@gmail.com</p>
       <p><strong>Phone:</strong> 01280464593</p>
-      <p><strong>Hobbies:</strong> Not provided</p>
+      <p><strong>Hobbies:</strong> Sports, music</p>
+      <p><strong>Skills:</strong> Teamwork, communication</p>
+      <p><strong>Learning:</strong> HTML, CSS, and coding basics</p>
       <p><a href="index.html" class="page-link">Back to FCAI</a></p>
     </div>
   </div>
+
+  <script>
+    const btn = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+      document.body.classList.add("dark-mode");
+      btn.textContent = "Light Mode";
+    }
+
+    btn.addEventListener("click", function () {
+      document.body.classList.toggle("dark-mode");
+      const isDark = document.body.classList.contains("dark-mode");
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+      btn.textContent = isDark ? "Light Mode" : "Dark Mode";
+    });
+  </script>
 
 </body>
 </html>
