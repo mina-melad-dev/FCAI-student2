@@ -1,5 +1,6 @@
 body {
   background-color: #f4f6f9;
+  color: #333333;
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
@@ -13,8 +14,23 @@ body {
 }
 
 .header h1 {
-  margin: 0;
+  margin: 0 0 10px 0;
   font-size: 28px;
+}
+
+.theme-btn {
+  background-color: #ffffff;
+  color: #222222;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  opacity: 0.9;
 }
 
 .container {
@@ -77,4 +93,41 @@ a:hover {
   display: inline-block;
   margin-top: 6px;
   font-weight: bold;
+}
+
+/* تنسيقات الدارك مود */
+body.dark-mode {
+  background-color: #121212;
+  color: #e5e7eb;
+}
+
+body.dark-mode .header {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+body.dark-mode .theme-btn {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  border-color: #333333;
+}
+
+body.dark-mode h2 {
+  color: #ffffff;
+}
+
+body.dark-mode p {
+  color: #d1d5db;
+}
+
+body.dark-mode a {
+  color: #60a5fa;
+}
+
+body.dark-mode .avatar {
+  border-color: #3f3f46;
 }
