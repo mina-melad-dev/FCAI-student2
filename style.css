@@ -69,12 +69,30 @@ body {
 
 .avatar {
   width: 100%;
-  height: 240px;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: 50% 0%;
+  object-position: center 20%;
   border-radius: 6px;
   border: 1px solid #e1e4e8;
   display: block;
+}
+
+/* تحكم مخصص لزاوية كل صورة جوه نفس المربع المتساوي */
+.pos-top {
+  object-position: center top;
+}
+
+.pos-upper {
+  object-position: center 15%;
+}
+
+.pos-mid-upper {
+  object-position: center 25%;
+}
+
+.fit-full {
+  object-fit: contain;
+  background-color: #eef1f5;
 }
 
 h2 {
@@ -154,4 +172,8 @@ body.dark-mode a {
 
 body.dark-mode .avatar {
   border-color: #3f3f46;
+}
+
+body.dark-mode .fit-full {
+  background-color: #262930;
 }
