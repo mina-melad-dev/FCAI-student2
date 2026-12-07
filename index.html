@@ -65,7 +65,13 @@
 
     <div class="card">
       <div>
-        <img src="youssef-tamam.jpeg" alt="Youssef Tamam" class="avatar">
+        <img
+          src="youssef tamam.jpeg"
+          alt="Youssef Tamam"
+          class="avatar"
+          data-fallbacks='["youssef tamam.jpg","youssef-tamam.jpeg","youssef-tamam.jpg","youssef tamam.png","youssef-tamam.png"]'
+          onerror="tryNextImg(this)"
+        >
         <h2>Youssef Tamam</h2>
       </div>
       <p><a href="youssef-tamam.html" class="page-link">Open Page</a></p>
@@ -112,6 +118,18 @@
       localStorage.setItem("theme", isDark ? "dark" : "light");
       btn.textContent = isDark ? "Light Mode" : "Dark Mode";
     });
+
+    function tryNextImg(img) {
+      if (!img.dataset.fallbacks) return;
+      const list = JSON.parse(img.dataset.fallbacks);
+      const idx = Number(img.dataset.idx || 0);
+      if (idx < list.length) {
+        img.dataset.idx = idx + 1;
+        img.src = list[idx];
+      } else {
+        img.onerror = null;
+      }
+    }
   </script>
 
 </body>
