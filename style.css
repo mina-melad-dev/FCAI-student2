@@ -40,7 +40,7 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
-  align-items: start;
+  align-items: stretch;
   box-sizing: border-box;
 }
 
@@ -69,9 +69,9 @@ body {
 
 .avatar {
   width: 100%;
-  height: auto;
-  max-height: 360px;
-  object-fit: contain;
+  height: 240px;
+  object-fit: cover;
+  object-position: 50% 0%;
   border-radius: 6px;
   border: 1px solid #e1e4e8;
   display: block;
