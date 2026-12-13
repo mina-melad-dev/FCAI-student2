@@ -14,23 +14,8 @@ body {
 }
 
 .header h1 {
-  margin: 0 0 10px 0;
+  margin: 0;
   font-size: 28px;
-}
-
-.theme-btn {
-  background-color: #ffffff;
-  color: #222222;
-  border: none;
-  border-radius: 5px;
-  padding: 7px 16px;
-  font-size: 13px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.theme-btn:hover {
-  opacity: 0.9;
 }
 
 .container {
@@ -77,7 +62,6 @@ body {
   display: block;
 }
 
-/* تحكم مخصص لزاوية كل صورة جوه نفس المربع المتساوي */
 .pos-top {
   object-position: center top;
 }
@@ -135,45 +119,4 @@ a:hover {
     grid-template-columns: 1fr;
     gap: 14px;
   }
-}
-
-/* تنسيقات الدارك مود */
-body.dark-mode {
-  background-color: #121212;
-  color: #e5e7eb;
-}
-
-body.dark-mode .header {
-  background-color: #1f2937;
-  color: #ffffff;
-}
-
-body.dark-mode .theme-btn {
-  background-color: #374151;
-  color: #f9fafb;
-}
-
-body.dark-mode .card {
-  background-color: #1e1e1e;
-  border-color: #333333;
-}
-
-body.dark-mode h2 {
-  color: #ffffff;
-}
-
-body.dark-mode p {
-  color: #d1d5db;
-}
-
-body.dark-mode a {
-  color: #60a5fa;
-}
-
-body.dark-mode .avatar {
-  border-color: #3f3f46;
-}
-
-body.dark-mode .fit-full {
-  background-color: #262930;
 }
